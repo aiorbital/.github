@@ -1,3 +1,3 @@
 <p>
-  <img src="taglineGOAT.jpg">
+  <img src="header2.png">
 </p>
